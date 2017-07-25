@@ -1,9 +1,9 @@
 * workshop -- atelier
-* instructor -- formateur
+* instructor -- formateur/formatrice
 * to host -- accueillir
-* the host -- l'hôte
+* the host -- l'hôte/l'hôtesse
 * helper -- assistant
 * curriculum -- contenu
-* Data Carpentry coordinator -- le coordinateur de Data Carpentry
+* Data Carpentry coordinator -- le coordinateur/la coordinatrice de Data Carpentry
 * pre-workshop/post-workshop -- d'avant-atelier/d'après-atelier
 * survey -- enquête
