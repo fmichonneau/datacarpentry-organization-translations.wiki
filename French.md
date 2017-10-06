@@ -5,11 +5,11 @@ Le guide utilise l'écriture inclusive. Les formes féminines des mots sont indi
 
 * workshop -- atelier
 * lesson -- cours
-* instructor -- formateur/formatrice
+* instructor -- formateur⋅rice
 * to host -- accueillir
-* the host -- l'hôte/l'hôtesse
-* helper -- assistant
+* the host -- l'hôte⋅esse 
+* helper -- assistant⋅e
 * curriculum -- contenu
-* Data Carpentry coordinator -- le coordinateur/la coordinatrice de Data Carpentry
+* Data Carpentry coordinator -- le⋅a coordinateur⋅rice de Data Carpentry
 * pre-workshop/post-workshop -- d'avant-atelier/d'après-atelier
 * survey -- enquête
