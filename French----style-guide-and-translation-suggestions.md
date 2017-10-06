@@ -3,6 +3,8 @@ Le guide utilise l'écriture inclusive. Les formes féminines des mots sont indi
 - Mac <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> avec un agencement de clavier français
 - valeur unicode:  `U+00B7`.
 
+## Traductions
+
 * workshop -- atelier
 * lesson -- cours
 * instructor -- formateur⋅rice
